@@ -1,12 +1,21 @@
 services:
   directus:
-    image: directus/directus:latest
+    image: directus/directus:11.5
     environment:
       SECRET: zerodast-ci-secret-key
       ADMIN_EMAIL: admin@zerodast.local
       ADMIN_PASSWORD: Admin123!
       DB_CLIENT: sqlite3
       DB_FILENAME: /directus/database/data.db
+      HOST: "0.0.0.0"
+      PORT: "8055"
       TELEMETRY: "false"
+      LOG_LEVEL: "info"
     ports:
       - "8055:8055"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:8055/server/ping || exit 1"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+      start_period: 10s

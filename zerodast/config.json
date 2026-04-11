@@ -9,7 +9,7 @@
     "port": 8055,
     "basePath": "",
     "apiSignalPathPrefix": "/",
-    "healthPath": "/server/health",
+    "healthPath": "/server/ping",
     "openApiPath": "/server/specs/oas",
     "appImage": "node:20-alpine",
     "compose": {
