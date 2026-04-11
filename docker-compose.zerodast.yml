@@ -1,0 +1,12 @@
+services:
+  directus:
+    image: directus/directus:latest
+    environment:
+      SECRET: zerodast-ci-secret-key
+      ADMIN_EMAIL: admin@zerodast.local
+      ADMIN_PASSWORD: Admin123!
+      DB_CLIENT: sqlite3
+      DB_FILENAME: /directus/database/data.db
+      TELEMETRY: "false"
+    ports:
+      - "8055:8055"
