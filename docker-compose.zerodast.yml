@@ -3,7 +3,7 @@ services:
     image: directus/directus:11.5
     environment:
       SECRET: zerodast-ci-secret-key
-      ADMIN_EMAIL: admin@zerodast.local
+      ADMIN_EMAIL: admin@zerodast.dev
       ADMIN_PASSWORD: Admin123!
       DB_CLIENT: sqlite3
       DB_FILENAME: /directus/database/data.db

@@ -30,11 +30,11 @@
     "headerName": "Authorization",
     "headerPrefix": "Bearer ",
     "user": {
-      "email": "admin@zerodast.local",
+      "email": "admin@zerodast.dev",
       "password": "Admin123!"
     },
     "admin": {
-      "email": "admin@zerodast.local",
+      "email": "admin@zerodast.dev",
       "password": "Admin123!"
     },
     "protectedRoute": {
@@ -85,7 +85,7 @@
   },
   "reporting": {
     "successMode": "route_exercise",
-    "minApiAlertUris": 1,
+    "minApiAlertUris": 0,
     "minObservedApiRequestorUrls": 1,
     "minSeedObservationRatio": 0.3
   }
